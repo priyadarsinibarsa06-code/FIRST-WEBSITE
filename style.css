@@ -1,0 +1,343 @@
+body {
+  background-color: #0b0f14;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding-top: 100px;
+}
+
+h1 {
+  color: yellow;
+  font-size: 40px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: yellow;
+  border: none;
+  font-size: 16px;
+}
+.login-box{
+  background:#020617;
+  width:300px;
+  margin:100px auto;
+  padding:30px;
+  text-align:center;
+  border:2px solid yellow;
+}
+
+.login-box input{
+  width:90%;
+  padding:10px;
+  margin:10px 0;
+}
+
+.login-box button{
+  width:100%;
+  padding:10px;
+  background:yellow;
+  border:none;
+  font-weight:bold;
+}
+.weapons{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+}
+
+.gun{
+  background:#020617;
+  padding:20px;
+  border:2px solid yellow;
+  width:120px;
+}
+@media (max-width:600px){
+  .weapons{
+    flex-direction:column;
+    align-items:center;
+  }
+}
+
+.navbar{
+  background:#020617;
+  padding:15px;
+  text-align:center;
+}
+
+.navbar a{
+  color:yellow;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.navbar a:hover{
+  color:white;
+}
+.gun img{
+  width:100%;
+  height:120px;
+  object-fit:cover;
+}
+
+.gun{
+  background:#020617;
+  padding:20px;
+  border:2px solid yellow;
+  width:160px;
+  text-align:center;
+  transition: 0.3s ease;
+  box-shadow: 0 0 0px yellow;
+}
+
+.gun:hover{
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 20px yellow;
+}
+
+.gun p{
+  margin-top:10px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+
+button:hover{
+  background:white;
+  color:black;
+  box-shadow: 0 0 15px yellow;
+  cursor:pointer;
+}
+
+.title{
+  text-align:center;
+  margin:40px 0;
+  color:yellow;
+}
+
+.tournaments{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+.t-card{
+  background:#020617;
+  border:2px solid yellow;
+  padding:25px;
+  width:220px;
+  text-align:center;
+  transition:0.3s ease;
+  box-shadow:0 0 0 yellow;
+}
+
+.t-card:hover{
+  transform: translateY(-10px);
+  box-shadow:0 0 25px yellow;
+}
+
+.t-card h2{
+  color:yellow;
+  margin-bottom:10px;
+}
+.popup{
+  display:none;
+  position:fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background:rgba(0,0,0,0.7);
+  justify-content:center;
+  align-items:center;
+}
+
+.popup-box{
+  background:#020617;
+  padding:30px;
+  border:2px solid yellow;
+  color:white;
+  text-align:center;
+}
+footer{
+  background:#020617;
+  color:yellow;
+  text-align:center;
+  padding:15px;
+  margin-top:40px;
+  font-size:14px;
+}
+.game-box{
+  width:300px;
+  margin:40px auto;
+  padding:20px;
+  text-align:center;
+  border:2px solid yellow;
+  background:#020617;
+  color:white;
+}
+
+.game-box button{
+  margin-top:15px;
+  padding:10px 20px;
+  background:yellow;
+  border:none;
+  font-weight:bold;
+  cursor:pointer;
+}
+@media (max-width: 768px){
+  .navbar{
+    display:flex;
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .navbar a{
+    padding:12px;
+    font-size:16px;
+  }
+}
+@media (max-width: 768px){
+  .weapons{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .gun{
+    width:90%;
+  }
+}
+@media (max-width: 768px) {
+
+  body {
+    padding-top: 20px;
+  }
+
+  /* NAVBAR */
+  .navbar {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  .navbar a {
+    display: block;
+    padding: 8px;
+    font-size: 16px;
+  }
+
+  /* TITLE */
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  /* WEAPONS GRID */
+  .weapons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .gun {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .gun img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* BUTTONS */
+  button {
+    width: 90%;
+    max-width: 300px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 768px) {
+
+  .weapons {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center;
+  }
+
+  .gun {
+    width: 90% !important;
+    margin-bottom: 20px;
+  }
+
+}
+
+button {
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px yellow;
+}
+
+.gun {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gun:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px yellow;
+}
+
+.navbar a:hover {
+  color: white;
+  text-shadow: 0 0 10px yellow;
+}
+.game-box{
+  position: relative;
+  width: 320px;
+  height: 300px;
+  margin: 20px auto;
+  border: 2px solid yellow;
+  padding: 10px;
+}
+
+#target{
+  width: 70px;
+  position: absolute;
+  cursor: crosshair;
+  transition: all 0.25s ease;
+}
+.game-box{
+  position: relative;
+  width: 320px;
+  height: 300px;
+  margin: 20px auto;
+  border: 2px solid yellow;
+  padding: 10px;
+  text-align: center;
+}
+
+#target{
+  width: 70px;
+  position: absolute;
+  top: 120px;
+  left: 120px;
+  cursor: crosshair;
+  transition: all 0.2s ease;
+}
+#target{
+  width: 70px;
+  height: 70px;
+  position: absolute;
+  top: 100px;
+  left: 100px;
+  cursor: crosshair;
+
+  z-index: 10;        /* 🔥 MOST IMPORTANT */
+  display: block;    /* 🔥 FORCE SHOW */
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BGMI Shooting Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 style="text-align:center; color:yellow;">BGMI ARENA</h1>
+<h2 style="text-align:center;">🎯 Shooting Mini Game</h2>
+
+<button id="enableSoundBtn" onclick="enableSound()"
+  style="display:block;margin:15px auto;padding:10px 20px;background:yellow;border:none;">
+🔊 ENABLE SOUND
+</button>
+
+<div class="game-box">
+
+  <p>⏱ Time Left: <span id="time">30</span> sec</p>
+  <p>🎯 Score: <span id="score">0</span></p>
+  <p>🏆 Best Score: <span id="bestScore">0</span></p>
+
+  <!-- TARGET IMAGE -->
+ <img id="target" src="target.png" onclick="hitTarget()">
+
+  <br><br>
+  <button onclick="restartGame()">🔁 Restart Game</button>
+
+</div>
+
+<!-- SOUNDS -->
+<audio id="akmSound" src="sounds/akm.mp3.mp3"></audio>
+<audio id="m416Sound" src="sounds/m416.mp3.mp3"></audio>
+<audio id="sniperSound" src="sounds/sniper.mp3.mp3"></audio>
+
+<script src="game.js"></script>
+</body>
+</html>

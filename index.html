@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BGMI Arena</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <a href="index.html">Home</a>
+  <a href="login.html">Login</a>
+  <a href="tournament.html">Tournament</a>
+  <a href="game.html">Play Game</a>
+</div>
+
+<h1 style="text-align:center; color:yellow;">BGMI ARENA</h1>
+<p style="text-align:center;">Welcome to Battlegrounds Mobile India</p>
+
+<h2 style="text-align:center;">Weapons</h2>
+
+<button onclick="testAllSounds()">
+  🔊 TEST ALL SOUNDS (AKM • M416 • Sniper)
+</button>
+
+<button id="enableSoundBtn" onclick="enableSound()" style="
+  display:block;
+  margin:20px auto;
+  padding:10px 20px;
+  background:yellow;
+  border:none;
+  font-weight:bold;
+  cursor:pointer;
+">
+🔊 ENABLE SOUND
+</button>
+
+<!-- WEAPONS SECTION -->
+<div class="weapons">
+
+  <div class="gun" onclick="playGun('AKM')">
+    <img src="images/akm.jpg">
+    <p>AKM</p>
+  </div>
+
+  <div class="gun" onclick="playGun('M416')">
+    <img src="images/m4l6.jpg">
+    <p>M416</p>
+  </div>
+
+  <div class="gun" onclick="playGun('Sniper')">
+    <img src="images/sniper.webp">
+    <p>Sniper</p>
+  </div>
+
+</div>
+
+<!-- AUDIO FILES -->
+<audio id="akmSound" src="sounds/akm.mp3.mp3"></audio>
+<audio id="m416Sound" src="sounds/m416.mp3.mp3"></audio>
+<audio id="sniperSound" src="sounds/sniper.mp3.mp3"></audio>
+
+<!-- POPUP -->
+<div id="weaponPopup" class="popup">
+  <div class="popup-box">
+    <h2 id="weaponName">AKM</h2>
+    <p>Damage: <strong id="damage">High</strong></p>
+    <p>Fire Rate: <strong id="rate">Medium</strong></p>
+    <button onclick="closePopup()">Close</button>
+  </div>
+</div>
+
+<!-- SCRIPT -->
+<script>
+let soundEnabled = false;
+
+function enableSound(){
+  const sounds = document.querySelectorAll("audio");
+
+  sounds.forEach(sound => {
+    sound.muted = true;
+    sound.play().then(() => {
+      sound.pause();
+      sound.currentTime = 0;
+      sound.muted = false;
+    });
+  });
+
+  soundEnabled = true;
+  document.getElementById("enableSoundBtn").innerText = "✅ Sound Enabled";
+}
+
+function playGun(type){
+  if(!soundEnabled){
+    alert("Please click ENABLE SOUND first 🔊");
+    return;
+  }
+
+  const sound = document.getElementById(type + "Sound");
+  sound.currentTime = 0;
+  sound.play();
+}
+
+/* 👇 YE FUNCTION YAHAN ADD KARO */
+function testAllSounds(){
+  if(!soundEnabled){
+    alert("Please click ENABLE SOUND first 🔊");
+    return;
+  }
+
+  const sounds = [
+    document.getElementById("akmSound"),
+    document.getElementById("m416Sound"),
+    document.getElementById("sniperSound")
+  ];
+
+  let i = 0;
+
+  function playNext(){
+    if(i >= sounds.length) return;
+    sounds[i].currentTime = 0;
+    sounds[i].play();
+    i++;
+    setTimeout(playNext, 1200);
+  }
+
+  playNext();
+}
+</script>
+
+</body>
+</html>

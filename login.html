@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BGMI Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <a href="index.html">Home</a>
+  <a href="login.html">Login</a>
+  <a href="tournament.html">Tournament</a>
+  <a href="game.html">Play Game</a>
+</div>
+
+<div class="login-box">
+  <h2>BGMI Login</h2>
+
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+
+  <button onclick="validateLogin()">Login</button>
+
+  <!-- error / success message -->
+  <p id="error"></p>
+
+  <p>New Player? <a href="#">Register</a></p>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>
